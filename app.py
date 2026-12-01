@@ -1,10 +1,11 @@
+import os
 from flask import Flask
-
 app = Flask(__name__)
 
-@app.route("/")
+@app.route('/')
 def home():
-    return "<h1>Hello from Abuja! I am LIVE!</h1><p>Deployed by Abdoolisa</p>"
+    return "Hello from Abuja! I am LIVE!"
 
-if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000)
+if __name__ == '__main__':
+    port = int(os.environ.get("PORT", 5000))
+    app.run(host='0.0.0.0', port=port)
