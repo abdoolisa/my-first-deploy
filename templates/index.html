@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Meet Abdullahi Abubakar Isa, a Python developer in Kano, Nigeria, building with Flask.">
+    <meta name="theme-color" content="#0b1020">
+    <title>Abdullahi Abubakar Isa | Snr Devops Engineer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="/" aria-label="Abdullahi Isa, home">
+                <span class="brand-mark" aria-hidden="true">AA</span>
+                <span class="brand-name">Abdullahi Isa</span>
+            </a>
+            <a class="header-link" href="mailto:abdoolm2@gmail.com">Get in touch <span aria-hidden="true">&rarr;</span></a>
+        </header>
+
+        <main>
+            <section class="hero" aria-labelledby="hero-title">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> My first project is live</p>
+                    <p class="intro-label">Hello, I'm</p>
+                    <h1 id="hero-title">Abdullahi<br>Abubakar <span>Isa.</span></h1>
+                    <p class="role">Python developer <span aria-hidden="true">/</span> Flask builder</p>
+                    <p class="intro">
+                        I built this website with Flask, pushed it to GitHub, and deployed it to Render.
+                        This is my first live project, and I am just getting started.
+                    </p>
+
+                    <div class="actions" aria-label="Contact and profile links">
+                        <a class="button button-primary" href="https://github.com/abdoolisa" target="_blank" rel="noopener noreferrer">
+                            Explore my GitHub <span aria-hidden="true">&nearr;</span>
+                        </a>
+                        <a class="button button-secondary" href="mailto:abdoolm2@gmail.com">Email me</a>
+                    </div>
+                </div>
+
+                <aside class="profile-card" aria-labelledby="about-title">
+                    <div class="avatar" aria-hidden="true">AA</div>
+                    <p class="card-kicker">A little about me</p>
+                    <h2 id="about-title">Building one project at a time.</h2>
+                    <p class="card-copy">Curious about Python and the web. Learning by making things and putting them out there.</p>
+
+                    <dl class="details">
+                        <div class="detail-row">
+                            <dt>Based in</dt>
+                            <dd>Kano, Nigeria</dd>
+                        </div>
+                        <div class="detail-row">
+                            <dt>Building with</dt>
+                            <dd>
+                                <span class="tag">Python</span>
+                                <span class="tag">Flask</span>
+                            </dd>
+                        </div>
+                    </dl>
+
+                    <a class="whatsapp-link" href="https://wa.me/2348032364280" target="_blank" rel="noopener noreferrer">
+                        Chat on WhatsApp <span aria-hidden="true">&nearr;</span>
+                    </a>
+                </aside>
+            </section>
+
+            <section class="highlights" aria-label="Profile highlights">
+                <div class="highlight">
+                    <span class="highlight-value">01</span>
+                    <span class="highlight-label">Live project</span>
+                </div>
+                <div class="highlight">
+                    <span class="highlight-value">Python</span>
+                    <span class="highlight-label">Primary language</span>
+                </div>
+                <div class="highlight">
+                    <span class="highlight-value">Flask</span>
+                    <span class="highlight-label">Web framework</span>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <span>Built by Abdullahi</span>
+            <span>&copy; {{ current_year }} Abdullahi Abubakar Isa</span>
+        </footer>
+    </div>
+</body>
+</html>
