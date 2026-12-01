@@ -29,7 +29,7 @@ def home():
     </head>
     <body>
         <div class="card">
-            <span class="badge">● LIVE ON THE INTERNET</span>
+            <span class="badge">LIVE ON THE INTERNET</span>
             <h1>Hello, I'm a<br><span>Developer from Abuja</span></h1>
             <p>I built this website with Python & Flask, pushed it to GitHub, and deployed it to Render. No localhost. This is real.</p>
             <div class="stats">
@@ -37,17 +37,12 @@ def home():
                 <div class="stat"><b>Python</b><small>Flask</small></div>
                 <div class="stat"><b>Abuja</b><small>Nigeria</small></div>
             </div>
-            <a class="btn" href="https://github.com" target="_blank">View My GitHub →</a>
-            <a class="btn btn2" href="/">Refresh Page ↻</a>
-            <p style="margin-top:20px; font-size:13px;">Built by you • 2026</p>
+            <a class="btn" href="https://github.com" target="_blank">View My GitHub</a>
+            <a class="btn btn2" href="/">Refresh Page</a>
+            <p style="margin-top:20px; font-size:13px;">Built by you - 2026</p>
         </div>
     </body>
     </html>
-    """
-
-if __name__ == '__main__':
-    port = int(os.environ.get('PORT', 5000))
-    app.run(host='0.0.0.0', port=port)
     """
 
 if __name__ == '__main__':
