@@ -1,89 +1,611 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Meet Abdullahi Abubakar Isa, a Snr Devops Engineer based in Kano, Nigeria.">
-    <meta name="theme-color" content="#0b1020">
-    <title>Abdullahi Abubakar Isa | Snr Devops Engineer</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-</head>
-<body>
-    <div class="page-shell">
-        <header class="site-header">
-            <a class="brand" href="/" aria-label="Abdullahi Isa, home">
-                <span class="brand-mark" aria-hidden="true">AA</span>
-                <span class="brand-name">Abdullahi Isa</span>
-            </a>
-            <a class="header-link" href="mailto:abdoolm2@gmail.com">Get in touch <span aria-hidden="true">&rarr;</span></a>
-        </header>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <main>
-            <section class="hero" aria-labelledby="hero-title">
-                <div class="hero-copy">
-                    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> My first project is live</p>
-                    <p class="intro-label">Hello, I'm</p>
-                    <h1 id="hero-title">Abdullahi<br>Abubakar <span>Isa.</span></h1>
-                    <p class="role">Snr Devops Engineer</p>
-                    <p class="intro">
-                        I built this website with Flask, pushed it to GitHub, and deployed it to Render.
-                        This is my first live project, and I am just getting started.
+    <meta name="description"
+          content="Abdullahi Abubakar Isa — DevOps Engineer focused on cloud technologies, containerisation, automation and continuous delivery.">
+
+    <meta name="theme-color" content="#0b1120">
+
+    <title>Abdullahi Abubakar Isa | DevOps Engineer</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="site-wrapper">
+
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+
+        <a href="#home" class="brand">
+            <span class="brand-logo">AA</span>
+            <span>Abdullahi Isa</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="mailto:abdoolm2@gmail.com"
+           class="header-contact">
+            Let's Connect <span>↗</span>
+        </a>
+
+    </header>
+
+
+    <main id="main">
+
+        <!-- 01. HERO SECTION -->
+
+        <section class="hero section" id="home">
+
+            <div class="hero-content">
+
+                <div class="availability">
+                    <span class="availability-dot"></span>
+                    DevOps Engineering | Cloud & Automation
+                </div>
+
+                <p class="hero-greeting">Hello, I'm</p>
+
+                <h1>
+                    Abdullahi<br>
+                    Abubakar <span>Isa.</span>
+                </h1>
+
+                <h2 class="hero-role">
+                    DevOps Engineer
+                    <span>|</span>
+                    Cloud & Automation
+                </h2>
+
+                <p class="hero-description">
+                    Passionate about building, deploying and maintaining
+                    reliable applications through containerisation,
+                    automation and modern DevOps practices.
+
+                    I believe in learning through practical experience,
+                    solving problems and continuously improving.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Work <span>↗</span>
+                    </a>
+
+                    <a href="mailto:abdoolm2@gmail.com"
+                       class="btn btn-outline">
+                        Get In Touch
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/abdoolisa"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://wa.me/2348032364280"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        WhatsApp ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <aside class="hero-card">
+
+                <div class="card-top">
+                    <span class="card-indicator"></span>
+                    PERSONAL PROFILE
+                </div>
+
+                <div class="profile-avatar">AA</div>
+
+                <p class="profile-label">Professional Focus</p>
+
+                <h3>Building reliable systems through automation.</h3>
+
+                <p class="profile-description">
+                    Focused on DevOps practices, infrastructure,
+                    containerisation and continuous delivery.
+                </p>
+
+                <div class="profile-details">
+
+                    <div>
+                        <span>Location</span>
+                        <strong>Kano, Nigeria</strong>
+                    </div>
+
+                    <div>
+                        <span>Qualification</span>
+                        <strong>MBA</strong>
+                    </div>
+
+                    <div>
+                        <span>Focus</span>
+                        <strong>Cloud & Automation</strong>
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+
+        <!-- 02. ABOUT ME -->
+
+        <section class="section content-section" id="about">
+
+            <div class="section-heading">
+                <span class="section-number">01 / ABOUT</span>
+                <h2>About Me</h2>
+                <p>My background, interests and professional direction.</p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-main">
+
+                    <h3>
+                        A continuous learner with a passion
+                        for technology and innovation.
+                    </h3>
+
+                    <p>
+                        I am Abdullahi Abubakar Isa, a Mathematics
+                        graduate and Master of Business Administration
+                        (MBA) holder with a growing passion for
+                        technology, infrastructure and automation.
                     </p>
 
-                    <div class="actions" aria-label="Contact and profile links">
-                        <a class="button button-primary" href="https://github.com/abdoolisa" target="_blank" rel="noopener noreferrer">
-                            Explore my GitHub <span aria-hidden="true">&nearr;</span>
-                        </a>
-                        <a class="button button-secondary" href="mailto:abdoolm2@gmail.com">Email me</a>
+                    <p>
+                        My DevOps journey is driven by practical learning.
+                        I work with Linux, Git, GitHub, Docker and
+                        CI/CD workflows, developing the ability to
+                        build applications, containerise them and
+                        automate their deployment.
+                    </p>
+
+                    <p>
+                        Beyond personal development, I enjoy sharing
+                        knowledge, supporting fellow learners and
+                        contributing to a collaborative learning
+                        environment.
+                    </p>
+
+                    <p>
+                        My goal is to develop dependable technical
+                        solutions and grow in cloud infrastructure,
+                        automation and modern deployment practices.
+                    </p>
+
+                </div>
+
+                <div class="about-highlight">
+
+                    <span class="highlight-icon">✦</span>
+
+                    <h3>My Philosophy</h3>
+
+                    <p>
+                        Learn continuously. Build practically.
+                        Automate intelligently. Improve consistently.
+                    </p>
+
+                    <div class="about-tags">
+                        <span>Problem Solving</span>
+                        <span>Continuous Learning</span>
+                        <span>Collaboration</span>
                     </div>
+
                 </div>
 
-                <aside class="profile-card" aria-labelledby="about-title">
-                    <div class="avatar" aria-hidden="true">AA</div>
-                    <p class="card-kicker">A little about me</p>
-                    <h2 id="about-title">Building one project at a time.</h2>
-                    <p class="card-copy">Curious about Python and the web. Learning by making things and putting them out there.</p>
+            </div>
 
-                    <dl class="details">
-                        <div class="detail-row">
-                            <dt>Based in</dt>
-                            <dd>Kano, Nigeria</dd>
-                        </div>
-                        <div class="detail-row">
-                            <dt>Building with</dt>
-                            <dd>
-                                <span class="tag">Python</span>
-                                <span class="tag">Flask</span>
-                            </dd>
-                        </div>
-                    </dl>
+        </section>
 
-                    <a class="whatsapp-link" href="https://wa.me/2348032364280" target="_blank" rel="noopener noreferrer">
-                        Chat on WhatsApp <span aria-hidden="true">&nearr;</span>
-                    </a>
-                </aside>
-            </section>
 
-            <section class="highlights" aria-label="Profile highlights">
-                <div class="highlight">
-                    <span class="highlight-value">01</span>
-                    <span class="highlight-label">Live project</span>
-                </div>
-                <div class="highlight">
-                    <span class="highlight-value">Python</span>
-                    <span class="highlight-label">Primary language</span>
-                </div>
-                <div class="highlight">
-                    <span class="highlight-value">Flask</span>
-                    <span class="highlight-label">Web framework</span>
-                </div>
-            </section>
-        </main>
+        <!-- 03. TECHNICAL SKILLS -->
 
-        <footer class="site-footer">
-            <span>Built by Abdullahi</span>
-            <span>&copy; {{ current_year }} Abdullahi Abubakar Isa</span>
-        </footer>
-    </div>
+        <section class="section content-section" id="skills">
+
+            <div class="section-heading">
+                <span class="section-number">02 / CAPABILITIES</span>
+                <h2>Technical Skills</h2>
+                <p>
+                    Technologies and tools I work with
+                    and continue to develop.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <span class="skill-number">01</span>
+                    <h3>Linux & Systems</h3>
+                    <p>
+                        Linux fundamentals, command-line operations,
+                        file management, permissions and system processes.
+                    </p>
+                    <div class="skill-tags">
+                        <span>Linux</span>
+                        <span>Bash</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-number">02</span>
+                    <h3>Version Control</h3>
+                    <p>
+                        Managing source code, repositories,
+                        collaboration and development workflows.
+                    </p>
+                    <div class="skill-tags">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-number">03</span>
+                    <h3>Containerisation</h3>
+                    <p>
+                        Building container images, running
+                        applications in containers and managing
+                        container environments.
+                    </p>
+                    <div class="skill-tags">
+                        <span>Docker</span>
+                        <span>Dockerfiles</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-number">04</span>
+                    <h3>CI/CD & Automation</h3>
+                    <p>
+                        Working with automated workflows,
+                        application testing, image builds
+                        and deployment processes.
+                    </p>
+                    <div class="skill-tags">
+                        <span>GitHub Actions</span>
+                        <span>CI/CD</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-number">05</span>
+                    <h3>Web Application Deployment</h3>
+                    <p>
+                        Developing and deploying web applications
+                        and working with application servers.
+                    </p>
+                    <div class="skill-tags">
+                        <span>Flask</span>
+                        <span>Gunicorn</span>
+                        <span>Render</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <span class="skill-number">06</span>
+                    <h3>Cloud & Infrastructure</h3>
+                    <p>
+                        Developing practical knowledge of
+                        cloud infrastructure, deployment
+                        environments and automation.
+                    </p>
+                    <div class="skill-tags">
+                        <span>Cloud Fundamentals</span>
+                        <span>Infrastructure</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="section-note">
+                This skills section will evolve as I complete
+                more practical projects and expand my experience.
+            </p>
+
+        </section>
+
+
+        <!-- 04. FEATURED PROJECTS -->
+
+        <section class="section content-section" id="projects">
+
+            <div class="section-heading">
+                <span class="section-number">03 / SELECTED WORK</span>
+                <h2>Featured Projects</h2>
+                <p>
+                    Practical work demonstrating my
+                    technical development and learning.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-category">01 / WEB APPLICATION</span>
+                        <span class="project-symbol">↗</span>
+                    </div>
+
+                    <h3>Personal Portfolio Platform</h3>
+
+                    <p>
+                        A personal web application developed
+                        with Flask, containerised with Docker
+                        and deployed to Render.
+
+                        The deployment workflow uses GitHub Actions
+                        to automate image building, testing
+                        and deployment triggering.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Flask</span>
+                        <span>Docker</span>
+                        <span>GitHub Actions</span>
+                        <span>Render</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="https://my-first-deploy-8zh3.onrender.com"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Live Application ↗
+                        </a>
+
+                        <a href="https://github.com/abdoolisa"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <div class="project-top">
+                        <span class="project-category">02 / DEVOPS PRACTICE</span>
+                        <span class="project-symbol">⌘</span>
+                    </div>
+
+                    <h3>Docker & Containerisation Labs</h3>
+
+                    <p>
+                        Hands-on practice with container creation,
+                        image management, container networking
+                        and running applications in isolated
+                        environments.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Docker</span>
+                        <span>Containers</span>
+                        <span>Networking</span>
+                        <span>Linux</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a href="https://github.com/abdoolisa"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Explore GitHub ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="section-note">
+                More projects, practical demonstrations
+                and deployment case studies will be added
+                as they are completed.
+            </p>
+
+        </section>
+
+
+        <!-- 05. LEARNING & QUALIFICATIONS -->
+
+        <section class="section content-section" id="education">
+
+            <div class="section-heading">
+                <span class="section-number">04 / EDUCATION</span>
+                <h2>Learning & Qualifications</h2>
+                <p>
+                    Academic qualifications and continuous
+                    professional development.
+                </p>
+            </div>
+
+            <div class="education-grid">
+
+                <article class="education-card">
+                    <span class="education-icon">01</span>
+                    <div>
+                        <span class="education-type">ACADEMIC QUALIFICATION</span>
+                        <h3>Master of Business Administration</h3>
+                        <p>MBA — Completed</p>
+                    </div>
+                </article>
+
+                <article class="education-card">
+                    <span class="education-icon">02</span>
+                    <div>
+                        <span class="education-type">ACADEMIC BACKGROUND</span>
+                        <h3>Mathematics</h3>
+                        <p>Graduate</p>
+                    </div>
+                </article>
+
+                <article class="education-card">
+                    <span class="education-icon">03</span>
+                    <div>
+                        <span class="education-type">CONTINUOUS DEVELOPMENT</span>
+                        <h3>DevOps Engineering</h3>
+                        <p>
+                            Ongoing practical training in Linux,
+                            Git, Docker, CI/CD and cloud technologies.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 06. PROFESSIONAL DEVELOPMENT & MENTORING -->
+
+        <section class="section content-section" id="development">
+
+            <div class="section-heading">
+                <span class="section-number">05 / PROFESSIONAL DEVELOPMENT</span>
+                <h2>Beyond the Technology</h2>
+                <p>
+                    The principles that shape my professional
+                    and technical development.
+                </p>
+            </div>
+
+            <div class="development-grid">
+
+                <article class="development-card">
+                    <span>01</span>
+                    <h3>Practical Learning</h3>
+                    <p>
+                        Applying concepts through hands-on
+                        exercises, real applications and
+                        practical deployment challenges.
+                    </p>
+                </article>
+
+                <article class="development-card">
+                    <span>02</span>
+                    <h3>Mentoring & Collaboration</h3>
+                    <p>
+                        Sharing knowledge, supporting fellow
+                        learners and encouraging collaborative
+                        technical development.
+                    </p>
+                </article>
+
+                <article class="development-card">
+                    <span>03</span>
+                    <h3>Continuous Improvement</h3>
+                    <p>
+                        Building on existing knowledge,
+                        learning new technologies and
+                        improving the quality of my work.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 07. CONTACT -->
+
+        <section class="section contact-section" id="contact">
+
+            <span class="section-number">06 / GET IN TOUCH</span>
+
+            <h2>
+                Let's build something
+                <span>meaningful.</span>
+            </h2>
+
+            <p>
+                Interested in technology, DevOps,
+                cloud infrastructure or collaboration?
+                I'd be happy to connect.
+            </p>
+
+            <div class="contact-buttons">
+
+                <a href="mailto:abdoolm2@gmail.com"
+                   class="btn btn-primary">
+                    Send Me an Email ↗
+                </a>
+
+                <a href="https://github.com/abdoolisa"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-outline">
+                    GitHub Profile ↗
+                </a>
+
+                <a href="https://wa.me/2348032364280"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-outline">
+                    WhatsApp ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <a href="#home" class="footer-brand">
+            Abdullahi Isa.
+        </a>
+
+        <p>
+            Built with purpose. Improved continuously.
+        </p>
+
+        <span>
+            &copy; {{ current_year }} Abdullahi Abubakar Isa
+        </span>
+
+    </footer>
+
+</div>
+
 </body>
 </html>
